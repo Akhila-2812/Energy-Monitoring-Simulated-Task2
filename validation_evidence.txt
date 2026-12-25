@@ -1,28 +1,35 @@
 
-ENERGY MONITORING SYSTEM
-TASK 2 - VALIDATION EVIDENCE
+TASK 3 - BUILD ALERTS
+ENERGY MONITORING SYSTEM (SIMULATED)
 
-Project: Energy Monitoring (Simulated)
+VALIDATION RESULTS
+------------------------------
+Input file: energy_readings.csv
+Total readings checked: 24
+Total alerts generated: 6
 
-Total simulated readings: 24
+ALERT DETAILS
+------------------------------
+Reading 8  - Low Power Factor
+Reading 9  - Low Power Factor
+Reading 14 - Low Power Factor
+Reading 15 - Low Power Factor
+Reading 19 - Low Power Factor
+Reading 22 - High Power
 
-Voltage range: 220 V to 240 V - PASSED
-Current range: 1 A to 8 A - PASSED
-Power factor range: 0.80 to 0.99 - PASSED
+VALIDATION STATUS: SUCCESSFUL
 
-Power calculation:
-Power = Voltage x Current x Power Factor
-Result: PASSED
+OUTPUT FILE
+------------------------------
+alerts_report.csv
 
-Energy calculation:
-Energy (kWh) = Power (W) / 1000
-Result: PASSED
+TEST SUMMARY
+------------------------------
+CSV input validation: PASSED
+Reading processing: PASSED
+Threshold checking: PASSED
+Alert generation: PASSED
+CSV report generation: PASSED
 
-Total energy consumption: 17.934 kWh
-
-FINAL VALIDATION RESULT: PASSED
-
-Limitations:
-- All readings are simulated.
-- No physical sensors were connected.
-- Results are for demonstration purposes.
+All 24 simulated readings were processed successfully.
+The alert report was generated successfully.

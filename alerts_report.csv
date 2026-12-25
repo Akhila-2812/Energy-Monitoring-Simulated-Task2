@@ -1,0 +1,7 @@
+Reading,Alert,Voltage,Current,Power_Factor,Power
+8,Low Power Factor,233.96,3.38,0.83,656.35
+9,Low Power Factor,239.14,3.36,0.82,658.88
+14,Low Power Factor,231.55,5.93,0.81,1112.2
+15,Low Power Factor,224.56,3.03,0.82,557.94
+19,Low Power Factor,232.96,5.26,0.83,1017.06
+22,High Power,233.69,6.9,0.95,1531.84

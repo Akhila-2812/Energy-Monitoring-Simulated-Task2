@@ -1,41 +1,49 @@
 
-# Energy Monitoring System - Task 2
+# Energy Monitoring System – Task 3: Build Alerts
 
 ## Project Overview
-This project generates simulated electrical readings using Python.
+This project is part of a VLSI Design Internship.
+
+Task 3 focuses on building an alert-generation system using simulated energy monitoring readings.
 
 ## Objective
-Generate simulated voltage, current, power factor, power and energy readings.
+To identify abnormal simulated electrical readings using predefined thresholds and generate an alert report.
 
 ## Technologies Used
 - Python
 - CSV
 - Visual Studio Code
 
+## Input
+energy_readings.csv
+
+Contains 24 simulated sensor readings.
+
+## Alert Conditions
+- Voltage below 220 V: Low Voltage
+- Voltage above 240 V: High Voltage
+- Current above 7 A: High Current
+- Power factor below 0.85: Low Power Factor
+- Power above 1500 W: High Power
+
+## Output
+alerts_report.csv
+
+## Validation Results
+- Total readings checked: 24
+- Total alerts generated: 6
+- Low Power Factor alerts: 5
+- High Power alerts: 1
+
 ## Project Files
-- generate_readings.py - Generates simulated readings.
-- energy_readings.csv - Stores 24 simulated readings.
-- validate_readings.py - Validates generated data.
-- assumptions_and_decisions.md - Records assumptions and decisions.
-- validation_evidence.txt - Records validation results.
+- energy_readings.csv
+- build_alerts.py
+- alerts_report.csv
+- assumptions_and_decisions.md
+- validation_evidence.txt
 
-## Features
-- Generates 24 simulated readings.
-- Calculates electrical power.
-- Calculates energy consumption.
-- Exports readings into CSV format.
-- Validates generated readings.
+## Limitations
+This project uses simulated readings and assumed thresholds. It is not connected to real electrical equipment.
 
-## Results
-- Total readings: 24
-- Total energy consumption: 17.934 kWh
-- Validation result: PASSED
-
-## Assumptions and Limitations
-All readings are simulated.
-No physical sensors or electrical equipment are connected.
-The project is intended for demonstration and learning.
-
-## Conclusion
-The project successfully generated and validated
-24 simulated electrical readings using Python.
+## Status
+Task 3 – Build Alerts: Completed successfully.

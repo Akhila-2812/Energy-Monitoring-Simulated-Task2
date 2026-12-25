@@ -4,43 +4,37 @@
 ## Project
 Energy Monitoring System (Simulated)
 
-## Objective
-Generate simulated electrical readings and calculate
-power and energy consumption.
+## Task 3
+Build Alerts
 
-## Assumptions
+## 1. Input Data
+- Used 24 simulated readings from Task 2.
+- Input file: energy_readings.csv
+- No external or unlicensed data was used.
 
-1. The project uses simulated data, not real sensor readings.
-2. A total of 24 readings are generated.
-3. Voltage ranges from 220 V to 240 V.
-4. Current ranges from 1 A to 8 A.
-5. Power factor ranges from 0.80 to 0.99.
-6. Each reading represents one hour.
+## 2. Alert Thresholds
+- Low Voltage: Below 220 V
+- High Voltage: Above 240 V
+- High Current: Above 7 A
+- Low Power Factor: Below 0.85
+- High Power: Above 1500 W
 
-## Decisions
+## 3. Decisions
+- Python CSV module was used to read the input data.
+- Each reading was checked against the defined thresholds.
+- Multiple alerts can be generated for one reading.
+- Alerts are stored separately in alerts_report.csv.
+- Original simulated readings were not modified.
 
-1. Python was selected for generating simulated readings.
-2. Random values were used to simulate voltage and current.
-3. A fixed random seed was used for reproducibility.
-4. CSV was selected to store the generated readings.
-5. Power is calculated using:
+## 4. Validation
+- Total readings checked: 24
+- Total alerts generated: 6
+- Low Power Factor alerts: 5
+- High Power alerts: 1
+- CSV report generated successfully.
 
-   Power = Voltage × Current × Power Factor
-
-6. Energy is calculated using:
-
-   Energy (kWh) = Power (W) / 1000
-
-## Limitations
-
-1. Readings are simulated and not collected from actual sensors.
-2. The model does not represent real-time electricity usage.
-3. No actual electrical equipment is connected.
-4. Results are intended for demonstration and learning.
-
-## Conclusion
-
-The Python program successfully generated 24 simulated
-electrical readings. The validation program confirmed
-that the readings satisfy the specified ranges and
-calculation checks.
+## 5. Limitations
+- The project uses simulated sensor readings.
+- Thresholds are assumed for demonstration purposes.
+- This is not connected to real electrical hardware.
+- Alerts are generated using fixed thresholds.
