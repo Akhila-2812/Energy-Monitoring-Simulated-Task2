@@ -1,0 +1,28 @@
+
+ENERGY MONITORING SYSTEM
+TASK 2 - VALIDATION EVIDENCE
+
+Project: Energy Monitoring (Simulated)
+
+Total simulated readings: 24
+
+Voltage range: 220 V to 240 V - PASSED
+Current range: 1 A to 8 A - PASSED
+Power factor range: 0.80 to 0.99 - PASSED
+
+Power calculation:
+Power = Voltage x Current x Power Factor
+Result: PASSED
+
+Energy calculation:
+Energy (kWh) = Power (W) / 1000
+Result: PASSED
+
+Total energy consumption: 17.934 kWh
+
+FINAL VALIDATION RESULT: PASSED
+
+Limitations:
+- All readings are simulated.
+- No physical sensors were connected.
+- Results are for demonstration purposes.
